@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./d2b1f12c32dc543c72b85aa5cc60e16cdab27e79.jpg);
+    background-position: center;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin: 12px;
+
+    .list {
+        display: flex;
+        gap: 25px;
+        padding-left: 100px;
+
+        a {
+            color: rgba(135, 135, 135, 1);
+          
+            
+        }
+        .me{
+                color: white;
+            }
+    }
+
+    .buttons {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+
+        .buttonone {
+            width: 90px;
+            height: 56px;
+            border: none;
+            border-radius: 6px;
+            background-color: rgba(241, 65, 65, 1);
+            color: aliceblue;
+        }
+
+        .buttontwo {
+            width: 90px;
+            height: 56px;
+            border-radius: 6px;
+            border: 1px solid red;
+            background-color: transparent;
+            color: aliceblue;
+        }
+    }
+   
+}
+.dzebna{
+     i{
+        color: aliceblue;
+    padding: 16px;
+        font-size: 20px;
+        width: 56px;
+        height: 56px;
+        background: transparent;
+        border: 1px solid gray;
+        position: absolute;
+        right:250px;
+        top: 25px;
+        border-radius: 6px;
+    }
+}
+
+.center{
+    margin-top: 50px;
+
+
+    h1{
+        margin-top: 200px;
+        display: flex;
+        justify-content: center;
+        font-size: 48px;
+        font-weight:600;
+        line-height: 56px;
+        letter-spacing: -2%;
+        font-family: "inter";
+        font-style: bold;
+        width: 880;
+      
+
+
+   
+     }
+     p{
+        display: flex;
+        margin-top: 10px;
+        font-family: "inter";
+        color: rgba(45, 45, 45, 1);
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 26px;
+letter-spacing: -2%;
+        width: 880;
+  
+
+     }
+
+     
+}
+.buttonebi{
+       margin-top: 50px;
+        margin-left: 600px;
+         .oricali{
+            width: 179px;
+        height:56px ;
+        border-radius: 6px;
+        background-color: rgba(241, 65, 65, 1);
+        border: none;
+         }
+       
+     }
